@@ -5,7 +5,7 @@ header {
 
 header .container {
   display: flex;
-  justify-content: space-between; 
+  justify-content: space-between;
   align-items: center;
   background-color: var(--surface-color);
 }
@@ -20,12 +20,16 @@ header .container {
   max-width: 384px;
 }
 
+#profile img {
+  width: 176px;
+  height: 176px;
+}
+
 #profile h1 {
   font: var(--text-lg);
   color: var(--text-color-primary);
   margin-bottom: 8px;
 }
-
 
 #info {
   list-style: none;
